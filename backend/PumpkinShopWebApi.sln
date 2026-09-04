@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PumpkinShopWebApi", "PumpkinShopWebApi\PumpkinShopWebApi.csproj", "{91A639F8-12D3-4687-A5EF-76C1BBAAA84C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastructure", "Infrastructure\Infrastructure.csproj", "{7277408B-BE09-46B6-BCFE-0E577CF75294}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core", "Core\Core.csproj", "{7D15090F-17CB-423A-ABA9-666CC53A602A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{91A639F8-12D3-4687-A5EF-76C1BBAAA84C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91A639F8-12D3-4687-A5EF-76C1BBAAA84C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91A639F8-12D3-4687-A5EF-76C1BBAAA84C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91A639F8-12D3-4687-A5EF-76C1BBAAA84C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7277408B-BE09-46B6-BCFE-0E577CF75294}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7277408B-BE09-46B6-BCFE-0E577CF75294}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7277408B-BE09-46B6-BCFE-0E577CF75294}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7277408B-BE09-46B6-BCFE-0E577CF75294}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D15090F-17CB-423A-ABA9-666CC53A602A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D15090F-17CB-423A-ABA9-666CC53A602A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D15090F-17CB-423A-ABA9-666CC53A602A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D15090F-17CB-423A-ABA9-666CC53A602A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

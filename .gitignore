@@ -1,0 +1,44 @@
+﻿# ===== Node / Frontend =====
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+
+# ===== .NET / Backend =====
+backend/**/bin/
+backend/**/obj/
+backend/**/publish/
+backend/**/*.user
+backend/**/*.suo
+
+# ===== Docker =====
+docker-compose.override.yml
+*.pidb
+*.psess
+
+# ===== Environment =====
+.env
+.env.local
+.env.*.local
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.user
+*.suo
+*.DotSettings.user
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+*.tmp
+
+# ===== Logs =====
+logs/
+*.log
+*.log.*
+
+# ===== SSL =====
+ssl/*.pem
+ssl/*.key
+ssl/*.crt

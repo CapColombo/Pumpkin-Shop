@@ -1,0 +1,30 @@
+export const AUTH_MESSAGES = {
+  LOGIN_TITLE: "Вход",
+  REGISTER_TITLE: "Регистрация",
+  LOGIN_BUTTON: "Войти",
+  REGISTER_BUTTON: "Зарегистрироваться",
+  EMAIL_PLACEHOLDER: "email@mail.ru",
+  PASSWORD_PLACEHOLDER: "••••••••",
+  NAME_PLACEHOLDER: "Иванов Иван Иванович",
+  PHONE_PLACEHOLDER: "+7 (999) 999-99-99",
+  NO_ACCOUNT: "Нет аккаунта?",
+  HAS_ACCOUNT: "Уже есть аккаунт?",
+  REGISTER_LINK: "Зарегистрироваться",
+  LOGIN_LINK: "Войти",
+  EMAIL_REQUIRED: "Введите email",
+  EMAIL_INVALID: "Введите корректный email",
+  PASSWORD_REQUIRED: "Введите пароль",
+  PASSWORD_MIN: "Пароль должен быть не менее 4 символов",
+  NAME_REQUIRED: "Введите ФИО",
+  CONFIRM_PASSWORD_REQUIRED: "Подтвердите пароль",
+  CONFIRM_PASSWORD_MISMATCH: "Пароли не совпадают",
+  LOGIN_ERROR: "Ошибка входа",
+  REGISTER_ERROR: "Ошибка регистрации",
+  REGISTER_SUCCESS: "Регистрация прошла успешно",
+} as const;
+
+export const AUTH_ROUTES = {
+  LOGIN: "/login",
+  REGISTER: "/register",
+  CABINET: "/cabinet",
+} as const;

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3a448"/><stop offset="1" stop-color="#e2703a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#g)"/>
+  <g opacity=".12">
+    <circle cx="1050" cy="380" r="140" fill="#fff7ed"/>
+    <circle cx="160" cy="60" r="90" fill="#fff7ed"/>
+    <circle cx="1120" cy="60" r="40" fill="#fff7ed"/>
+  </g>
+  <g transform="translate(980,90)">
+    <ellipse cx="110" cy="150" rx="95" ry="105" fill="#ffb36b"/>
+    <path d="M65 55c-12-18-34-26-44-16-8 8-3 22 10 32" fill="none" stroke="#3e8e41" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="88" cy="150" rx="7" ry="9" fill="#fff7ed"/>
+    <ellipse cx="138" cy="150" rx="7" ry="9" fill="#fff7ed"/>
+    <path d="M90 178c12 12 26 12 38 0" fill="none" stroke="#7c2d12" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="70" y="150" font-family="Montserrat,sans-serif" font-size="46" font-weight="800" fill="#3b2418">Новая коллекция</text>
+  <text x="70" y="205" font-family="Montserrat,sans-serif" font-size="30" font-weight="600" fill="#3b2418">«Тыквенный сезон»</text>
+  <text x="70" y="255" font-family="Montserrat,sans-serif" font-size="20" fill="#5a3a20">Тёплый декор и уютные вещи для вашего дома</text>
+  <text x="70" y="305" font-family="Montserrat,sans-serif" font-size="18" fill="#fffbe9">Скидка 20% на всю новую коллекцию!</text>
+</svg>

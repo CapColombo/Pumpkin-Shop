@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c2703d"/><stop offset="1" stop-color="#a6522b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#g)"/>
+  <g opacity=".12">
+    <circle cx="1050" cy="380" r="140" fill="#fff7ed"/>
+    <circle cx="160" cy="60" r="90" fill="#fff7ed"/>
+  </g>
+  <g transform="translate(980,80) rotate(6)">
+    <rect x="30" y="40" width="80" height="120" rx="8" fill="#fff7ed"/>
+    <rect x="30" y="40" width="80" height="120" rx="8" fill="none" stroke="#e8b98a" stroke-width="3"/>
+    <rect x="50" y="55" width="40" height="40" rx="4" fill="#f3a448"/>
+    <circle cx="70" cy="155" r="7" fill="#e8b98a"/>
+  </g>
+  <g transform="translate(880,80) rotate(-6)">
+    <rect x="30" y="40" width="80" height="120" rx="8" fill="#fdeedd"/>
+    <rect x="30" y="40" width="80" height="120" rx="8" fill="none" stroke="#e8b98a" stroke-width="3"/>
+    <rect x="50" y="55" width="40" height="40" rx="4" fill="#e2703a"/>
+    <circle cx="70" cy="155" r="7" fill="#e8b98a"/>
+  </g>
+  <text x="70" y="150" font-family="Montserrat,sans-serif" font-size="46" font-weight="800" fill="#fff7ed">Подарки ручной работы</text>
+  <text x="70" y="205" font-family="Montserrat,sans-serif" font-size="30" font-weight="600" fill="#ffe8d0">Сделаны с душой к вашим близким</text>
+  <text x="70" y="255" font-family="Montserrat,sans-serif" font-size="20" fill="#ffedd8">Более 50 поводов для подарка. Быстрая доставка по почте.</text>
+  <text x="70" y="305" font-family="Montserrat,sans-serif" font-size="18" fill="#fffbe9">Закажите подарок уже сегодня!</text>
+</svg>
